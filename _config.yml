@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Vidya Mary George, PhD"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : &name "Vidya Mary George"
+description              : &description "Early-Career Researcher in Continental Philosophy & Hermeneutics | SME in LLM Validation & Academic Editor"   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "vidyamarygeorge/vidyamarygeorge.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,28 +24,29 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Vidya Mary George, PhD"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Continental Philosophy & Hermeneutics | SME in LLM Validation & Academic Editor"
+  location         : "Goa, India"
+  employer         : ""
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "vidyamarygeorge@gmail.com"
 
   # Academic websites
-  academia         : # URL
+  academia         : "https://unigoa.academia.edu/VidyaMaryGeorge"
   arxiv            : # URL - Update with the correct link to your profile
   googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/yourorcidurl"
   semantic         : # URL
-  ssrn             : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
+  philpeople       : "https://philpeople.org/profiles/vidya-mary-george"
+  pubmed           : 
+  researchgate     : "https://www.researchgate.net/profile/Vidya-George"
   scopus           : # URL
-  zotero           : # URL
-
+  linkedin         : "https://www.linkedin.com/in/vidya-mary-george/" # paste your LinkedIn username here 
+  orcid            : "https://orcid.org/0000-0002-9166-8211" # paste your full ORCID URL here (e.g. "https://orcid.org")
+  googlescholar    : # paste your full Google Scholar URL here if you have one
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
@@ -57,7 +58,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
