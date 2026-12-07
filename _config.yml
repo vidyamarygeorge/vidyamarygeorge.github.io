@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Vidya Mary George"
+  name             : "Vidya Mary George, PhD"
   pronouns         : "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "Continental Philosophy & Hermeneutics | SME in LLM Validation & Academic Editor"
+  location         : "Goa, India"
+  employer         : #"Red Brick University"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "vidyamarygeorge@gmail.com" 
 
   # Academic websites
   academia         : # URL
