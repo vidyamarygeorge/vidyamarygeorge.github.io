@@ -55,6 +55,9 @@
       {% endif %}
       {% if author.orcid %}
         <li><a href="{{ author.orcid }}"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      {% if author.philpeople %}
+        <li><a href="{{ author.philpeople }}"><i class="fas fa-fw fa-graduation-cap icon-pad-right" aria-hidden="true"></i>PhilPeople</a></li>
+      {% endif %}
       {% endif %}
       {% if author.pubmed %}
         <li><a href="{{ author.pubmed }}"><i class="ai ai-pubmed ai-fw icon-pad-right"></i>PubMed</a></li>
