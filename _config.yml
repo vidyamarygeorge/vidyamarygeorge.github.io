@@ -40,13 +40,13 @@ author:
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0002-9166-8211"
-  philpeople       : "https://philpeople.org/profiles/vidya-mary-george"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : "https://www.researchgate.net/profile/Vidya-George" # URL
   scopus           : "https://www.scopus.com/authid/detail.uri?authorId=60085777500" # URL
   zotero           : # URL
+  philpeople       : "https://philpeople.org/profiles/vidya-mary-george"
 
 
   # Repositories and software development
