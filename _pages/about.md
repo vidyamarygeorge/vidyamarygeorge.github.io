@@ -9,11 +9,11 @@ redirect_from:
 
 I am an early-career researcher in **Continental Philosophy and Hermeneutics**, having defended my PhD at Goa University in September 2026. My doctoral dissertation, *Hermeneutics of Space and Selfhood: A Study in the Philosophies of Foucault and Ricoeur*, investigates how spatiality, architecture, and metaphor shape human subjectivity and hermeneutical justice.
 
-Alongside my academic research, I work as a **Subject-Matter Expert (SME) in LLM Validation**, an **academic copyeditor**, and a **science communicator**, bringing philosophical rigor, conceptual clarity, and narrative precision to both scholarly manuscripts and AI reasoning evaluation.
+Alongside my academic research, I work as a **Subject-Matter Expert (SME) in LLM Validation**, an **academic copyeditor**, a **web & graphic designer**, and a **science communicator**, bringing philosophical rigour, conceptual clarity, and narrative precision to both scholarly manuscripts and AI reasoning evaluation.
 
 ### Current Focus
-* **Postdoctoral Research:** Seeking postdoctoral fellowships in Continental Philosophy, Hermeneutics, Spatiality, Environmental Philosophy, or Philosophy of Technology.
-* **AI Evaluation & Editorial Consulting:** Available for remote SME projects in LLM reasoning/ethics evaluation, rubric design, academic developmental editing, and proofreading.
+* **Postdoctoral Research:** Seeking postdoctoral fellowships in Continental Philosophy, Hermeneutics, Spatiality, and Environmental Philosophy.
+* **AI Evaluation & Editorial Consulting:** Available for remote SME projects in LLM reasoning/ethics evaluation, academic developmental editing, and proofreading.
 
 ### Research & Teaching Highlights
 * **Selected Publications:** Peer-reviewed articles in *Tópicos*, *Kritike*, *Problemos*, and *Philosophia Scientiæ*, plus a co-authored book chapter on forest rights and spatial justice.
