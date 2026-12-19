@@ -11,15 +11,9 @@
 main:
   - title: "Research"
     url: /publications/
-
-  - title: "Talks"
-    url: /talks/
-
-  - title: "Teaching"
+  - title: "Work"
+    url: /work/
+  - title: "Teaching & Service"
     url: /teaching/
-
-  - title: "AI & Editorial"
-    url: /portfolio/
-
   - title: "CV"
     url: /cv/
