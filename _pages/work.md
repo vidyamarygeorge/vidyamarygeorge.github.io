@@ -9,9 +9,7 @@ Remote, asynchronous collaboration across AI evaluation, academic and book editi
 ## AI Evaluation {#ai-evaluation}
 
 Subject Matter Expert, LLM Validation (freelance): reviewing AI-generated responses and writing reasoned justifications. Focused on careful conceptual analysis, accuracy, and clear, defensible evaluation notes.
-
 * Open to remote roles and freelance projects.
-* Working with me: email `vidyamarygeorge@gmail.com` with role details or project scope.
 
 ## Editorial {#editorial}
 
